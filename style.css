@@ -177,13 +177,14 @@ header{
     gap:25px;
 }
 .article{
-    height: 300px;
-    width:100px;
-    border-radius:60%;
+    height:20px;
+    width:50px;
+    border-radius:20%;
     object-fit:cover;
 }
 .cimg{
-    border-radius: 50%;
+    border-radius:50%;
+    
 }
 .card{
     /* background:#fff; */
@@ -200,8 +201,8 @@ header{
 }
 
 .card img{
-    width:90%;
-    height:250px;
+    width:80%;
+    height:230px;
     border: none;
     object-fit:cover;
 }
@@ -223,6 +224,7 @@ header{
     text-align:center;
     margin-bottom:30px;
     font-size:35px;
+    
 }
 
 .product-container{
@@ -276,14 +278,73 @@ header{
     background:#222;
 }
 
-/* Footer */
+.products{
+    width:90%;
+    margin:60px auto;
+}
 
-footer{
-    background:#222;
-    color:#fff;
+.products h2{
     text-align:center;
-    padding:25px;
-    margin-top:50px;
+    margin-bottom:30px;
+    font-size:35px;
+    color: rgba(9, 2, 47, 0.943);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: underline;
+}
+
+.product-container{
+    display:flex;
+    gap:20px;
+    overflow-x:auto;    
+    overflow-y:hidden;
+    scroll-behavior:smooth;
+    padding-bottom:15px;
+}
+.product{
+    min-width:260px;   
+    max-width:260px;
+    flex-shrink:0;
+    background: linear-gradient(100deg, #edede3, #dae769);
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.product:hover{
+    transform:scale(1.05);
+}
+
+.product img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.product h3{
+    margin:15px 0;
+}
+
+.product p{
+    color:black;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.product button{
+    margin:20px;
+    padding:12px 30px;
+    border:none;
+    background:#ff3f6c;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.product button:hover{
+    background:#222;
 }
 
 /* Responsive */
@@ -345,18 +406,4 @@ footer{
 
 }
 
-
-.men-container{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:25px;
-}
-
-
-
-.beauty-container{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:25px;
-}
 
