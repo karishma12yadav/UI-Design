@@ -304,7 +304,7 @@ header{
     min-width:260px;   
     max-width:260px;
     flex-shrink:0;
-    background: linear-gradient(100deg, #edede3, #dae769);
+    background: linear-gradient(100deg,#e0e0b5, #e17ca5);
     border-radius:15px;
     overflow:hidden;
     text-align:center;
@@ -324,6 +324,7 @@ header{
 
 .product h3{
     margin:15px 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 .product p{
@@ -407,3 +408,52 @@ header{
 }
 
 
+/* footer */
+footer{
+    background:#111111ea;
+    color:white;
+    padding:50px 10%;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+.footer-box{
+    flex:1;
+    min-width:200px;
+}
+.footer-box1{
+    flex:1;
+    min-width:200px;
+    margin-left: 200px;
+}
+
+.footer-box h2{
+    margin-bottom:10px;
+    color:white;
+}
+.footer-box1 h2{
+    margin-top: 20px;
+}
+
+
+
+address{
+    font-style:normal;
+
+}
+
+hr{
+    margin:35px 0 20px;
+    border:1px solid #333;
+}
+
+.copyright{
+    text-align:center;
+    color:#aaa;
+    font-size:15px;
+}
