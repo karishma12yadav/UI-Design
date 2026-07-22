@@ -101,57 +101,14 @@ header{
 /* Hero */
 
 .hero{
-    width:90%;
-    height: 600px;
-    /* background-color: #df194a; */
-     margin:40px auto; 
+    width:100%;
+    height: 690px;
     display:flex;
-    justify-content:space-between;
-    align-items:center;
-    gap:40px;
+    background-image:url(./WhatsApp\ Image\ 2026-07-16\ at\ 7.08.26\ PM.jpeg);
+    background-position:center;
+    background-size: cover;
 }
 
-/* .left{
-    flex:1;
-} */
-
-.left h1{
-    font-size:60px;
-    color:#222;
-}
-
-.left p{
-    margin:20px 0;
-    color:#666;
-    font-size:18px;
-}
-
-.left button{
-    padding:15px 35px;
-    border:none;
-    background:#ff3f6c;
-    color:#fff;
-    font-size:17px;
-    border-radius:30px;
-    cursor:pointer;
-    transition:.3s;
-}
-
-.left button:hover{
-    background:#222;
-}
-
- .right{
-    flex:1;
-} 
-
-.right img{
-    height:550px;
-    width:930px;
-    object-fit: cover;
-    object-position: center 25%;
-    border-radius:20px;
-}
 
     
     
@@ -162,6 +119,7 @@ header{
 .categories{
     width:90%;
     margin:auto;
+    margin-top: 20px;
 }
 
 .categories h2{
@@ -310,6 +268,9 @@ header{
     text-align:center;
     box-shadow:0 5px 15px rgba(0,0,0,.08);
     transition:.3s;
+}
+.product-container::-webkit-scrollbar{
+    display: none;
 }
 
 .product:hover{
